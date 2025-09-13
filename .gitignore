@@ -1,0 +1,35 @@
+# Large data files
+output_spectrogram/
+simple_spectrograms/
+simple_dataset/
+
+# Audio files
+*.wav
+
+# Model files
+*.pth
+*.pkl
+*.h5
+
+# IDE files
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Ignore everything except main.py
+*
+!main.py
+!.gitignore
